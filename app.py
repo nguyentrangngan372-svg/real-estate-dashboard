@@ -2265,7 +2265,7 @@ with tab3:
 
     st.markdown("### Công thức tính các chỉ số cốt lõi")
     st.latex(r"Risk\ Score = 0.5 \times Biến\ động + 0.3 \times Độ\ lệch\ xu\ hướng + 0.2 \times Gia\ tốc\ tăng\ trưởng")
-    st.latex(r"Opportunity\ Score = 0.30 \times Tăng\ trưởng + 0.25 \times CAGR + 0.2 \times Thanh\ khoản + 0.15 \times Giá\ trị + 0.1 \times Ổn\ định")
+    st.latex(r"Opportunity\ Score = 0.30 \times Tăng\ trưởng + 0.25 \times CAGR + 0.20 \times Thanh\ khoản + 0.15 \times Giá\ trị + 0.1 \times Ổn\ định")
 
     st.markdown("### Logic tính điểm theo từng mục tiêu đầu tư")
     st.markdown("- **Tăng trưởng tài sản**: `0.45×Opportunity + 0.20×Tăng trưởng + 0.15×CAGR + 0.10×Thanh khoản + 0.10×(100-Risk)`")
